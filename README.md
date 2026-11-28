@@ -55,3 +55,8 @@ JAVA_HOME='C:\jdk21' /c/jdk21/bin/java -jar gradle/wrapper/gradle-wrapper.jar as
 ## 文档与许可
 
 本项目仅用于学习和研究目的,严禁用于商用。
+
+
+## 意见反馈/福利
+请进QQ群：754935605   回答：Github
+
